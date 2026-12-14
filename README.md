@@ -1,7 +1,7 @@
 # Customer_Shopping_Behavior_Analysis
 End-to-end Customer Shopping Behavior Analysis using Python, MySQL, and Power BI to explore purchasing patterns, customer segmentation, product preferences, and revenue trends to generate actionable business insights.
 
-## 1. Project Overview
+## Project Overview
 
 This project focuses on analyzing customer shopping behavior using transactional data to identify purchasing patterns, customer preferences, spending trends, and subscription behavior.
 
@@ -9,7 +9,7 @@ The project follows an end-to-end Data Analytics workflow, starting with data lo
 
 The objective is to transform raw data into meaningful insights and provide business recommendations that support data-driven decision-making.
 
-## 2. Dataset
+## Dataset
 
 The dataset contains **3,900 customer purchase records** and **18 columns** covering customer demographics, product information, and shopping behavior.
 
@@ -22,7 +22,7 @@ The dataset contains **3,900 customer purchase records** and **18 columns** cove
 - Identified 37 missing values in the Review Rating column.
 - Performed data cleaning and preprocessing to improve data quality and consistency.
 
-## 3. Tools & Technologies
+## Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -35,7 +35,7 @@ The dataset contains **3,900 customer purchase records** and **18 columns** cove
 | Power BI | Interactive dashboard development |
 | Excel | Supporting data analysis and reporting |
 
-## 4. Project Steps
+## Project Steps
 
 ### Step 1: Data Loading and Exploratory Data Analysis (EDA)
 - Loaded the dataset into Python using Pandas.
@@ -67,7 +67,7 @@ The dataset contains **3,900 customer purchase records** and **18 columns** cove
 - Organized the findings and business recommendations.
 - Summarized the project activities and insights.
 
-## 5. Dashboard
+## Dashboard
 
 An interactive Power BI dashboard was developed to present key aspects of customer shopping behavior.
 
@@ -80,7 +80,7 @@ The dashboard helps explore:
 - <img width="1357" height="747" alt="image" src="https://github.com/user-attachments/assets/b4dc403c-8fde-4940-8033-f3161436c4fa" />
 
 
-## 6. Results and Insights
+## Results and Insights
 
 The analysis provides a structured understanding of customer shopping behavior through Python, SQL, and Power BI.
 
@@ -92,7 +92,7 @@ Key areas explored include:
 - Discount usage and its relationship with purchasing behavior.
 - Revenue contribution across different age groups.
 
-## 7. Business Recommendations
+## Business Recommendations
 
 Based on the analysis, the following recommendations can support business decision-making:
 
@@ -102,7 +102,7 @@ Based on the analysis, the following recommendations can support business decisi
 - **Improve Product Positioning:** Promote well-rated products and investigate products with lower customer ratings.
 - **Enhance Targeted Marketing:** Use customer demographics and purchasing patterns to develop focused marketing campaigns.
 
-## 8. Skills Demonstrated
+## Skills Demonstrated
 
 - Data Loading and Exploration
 - Exploratory Data Analysis (EDA)
@@ -116,7 +116,7 @@ Based on the analysis, the following recommendations can support business decisi
 - Business Analysis and Reporting
 - Data-Driven Decision Making
 
-## 9. Author
+## Author
 
 **Bhavana Rajendran**
 
